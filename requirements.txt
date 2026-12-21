@@ -2,9 +2,9 @@
 requests
 pandas
 plotly
-setuptools>=84.0.0
+setuptools>=84.2.1
 wheel
 urllib3>=2.8.1
-idna>=3.20
+idna>=3.22
 
 
